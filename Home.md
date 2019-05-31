@@ -24,6 +24,7 @@ Anlegen einer eigenen Ansicht `Top 10`
 * Den Punkt `Ansichten verwalten` auswählen
 * Den Button `Neu` auswählen
 * Im Dialog `Neue Ansicht erstellen` bei `Name der neuen Ansicht` den Text `Top 10` eingeben<br>
+
 Anlegen eines Feldes `Top 10`
 * Wählen Sie die Ansicht `Top 10` aus mit `Aufgaben -> Ansicht -> Ansicht ändern -> Top 10`
 * Rechtsklicken Sie auf einen Spaltentitel, z.B. `Betreff` und Menü `Feldauswahl` selektieren
@@ -32,6 +33,7 @@ Anlegen eines Feldes `Top 10`
   * Bei `Name` den Text `Top 10` eingeben
   * Bei `Typ` den Eintrag `Nummer` auswählen
   * Bei `Format` den Eintrag `Alle Ziffern: 1,234.567 -1,234.567` wählen und mit `OK` bestätigen.
+
 Eingeben der Prioriäten
 * Anzeigen der neuen Ansicht `Top 10` mit `Aufgaben -> Ansicht -> Ansicht ändern -> Top 10`
 * Auf das Icon `Ansichtseinstellungen` klicken

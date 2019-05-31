@@ -23,16 +23,26 @@ Anlegen einer eigenen Ansicht `Top 10`
 * Im Menü `Ansicht` das Icon `Ansicht ändern` auswählen
 * Den Punkt `Ansichten verwalten` auswählen
 * Den Button `Neu` auswählen
-* Im Dialog `Neue Ansicht erstellen` v´bei `Name der neuen Ansicht` den Text `Top 10` eingeben<br>
-Anlegen eines Feldes
+* Im Dialog `Neue Ansicht erstellen` bei `Name der neuen Ansicht` den Text `Top 10` eingeben<br>
+Anlegen eines Feldes `Top 10`
 * Wählen Sie die Ansicht `Top 10` aus mit `Aufgaben -> Ansicht -> Ansicht ändern -> Top 10`
 * Rechtsklicken Sie auf einen Spaltentitel, z.B. `Betreff` und Menü `Feldauswahl` selektieren
 * Auf `Neu` klicken
 * Im Dialog `Neue Spalte`
   * Bei `Name` den Text `Top 10` eingeben
   * Bei `Typ` den Eintrag `Nummer` auswählen
-  * Bei `Format` den Eintrag `Alle Ziffern: 1,234.567 -1,234.567` wählen.
-  * Mit 
+  * Bei `Format` den Eintrag `Alle Ziffern: 1,234.567 -1,234.567` wählen und mit `OK` bestätigen.
+Eingeben der Prioriäten
+* Anzeigen der neuen Ansicht `Top 10` mit `Aufgaben -> Ansicht -> Ansicht ändern -> Top 10`
+* Auf das Icon `Ansichtseinstellungen` klicken
+* Im Dialog `Erweiterte Ansichtseinstellungen` auf `Spalten` klicken
+* Im Dialog `Spalten anzeigen`
+  * In der Liste `Verfügbare Spalten auswählen aus` die Spalte `Top 10` auswählen und auf den Button`Hinzufügen` klicken.
+  * So lange auf `Nach oben` klicken, bis bei `Diese Spalten in dieser Reihenfolge anzeigen` die Spalte `Top 10` ganz oben  steht
+  * Mit `OK` bestätigen
+* In der Spalte `Top 10` zehn Aufgaben anlegen und mit den Prioritäten `1` bis `10` versehen
+
+
 ***
 # 4. Literaturhinweise
 ## Wie ich die Dinge geregelt kriege

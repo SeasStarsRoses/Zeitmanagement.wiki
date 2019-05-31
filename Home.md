@@ -3,8 +3,33 @@
 <!-- See Table of Contents generator at http://tableofcontents.herokuapp.com/ -->
 - [1. Zeitmanagement](1-zeitmanagement)
 - [2. Outlook](#2-outlook)
+- [3. Literaturhinweise](#3-literaturhinweise)
 ***
 # 1. Zeitmanagement
+Die Top 10 Methode:<br>
+* Die zehn wichtigsten Aufgaben des Tages aufschreiben
+* Die Aufgaben mit den Prioritäten 1 bis 10 versehen
+* Gleich mit der wichtigsten Aufgabe anfangen und sich durch nichts ablenken lassen
+* Wenn die Aufgabe abgearbeitet ist, wieder von vorne beginnen<br>
+Siehe Zeitmanagement mit Outlook, S. 64ff
 ***
 # 2. Outlook
 [Tastenkombinationen für Outlook](https://support.office.com/de-de/article/tastenkombinationen-für-outlook-3cdeb221-7ae5-4c1d-8c1d-9e63216c1efd "31.05.2019")
+***
+# 3. Literaturhinweise
+## Wie ich die Dinge geregelt kriege
+Titel: Wie ich die Dinge geregelt kriege: Selbstmanagement für den Alltag.<br> 
+Autor: David Allen
+Erscheinungsdatum: 13. April 2015<br>
+Verlag: Piper Taschenbuch<br>
+Auflage: Überarbeitete Neuausgabe 2015<br>
+ISBN-10: 3492307205<br>
+ISBN-13: 978-3492307208<br>
+## Zeitmanagement mit Outlook
+Titel: Zeitmanagement mit Outlook: Die Zeit im Griff mit Microsoft Outlook 2010 - 2016<br>
+Autoren: Lothar Seiwert, Holger Wöltje und Christian Obermayr<br>
+Erscheinungsdatum: 3. November 2016<br>
+Verlag: O'Reilly<br>
+Auflage: 11<br>
+ISBN-10: 3960090307<br>
+ISBN-13: 978-3960090304

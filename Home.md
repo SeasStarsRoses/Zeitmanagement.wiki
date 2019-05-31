@@ -30,7 +30,7 @@ Siehe Zeitmanagement mit Outlook, S. 64ff
 ## 3.1 Das Eisenhower-Prinzip
 Versehen Sie alle Ihre Tasks nach Prioritäten:
 * A: Hoch
-* B: Mittel
+* B: Normal
 * C: Niedrig
 ## 3.2 Die Top Ten Methode
 Anlegen einer eigenen Ansicht `Top 10`
